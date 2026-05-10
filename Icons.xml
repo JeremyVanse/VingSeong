@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icons -->
+<!-- Author: jerem -->
+<!-- DateCreated: 5/10/2026 5:37:12 PM -->
+<GameInfo>
+	<IconTextureAtlases>
+		<Row Name="ICON_ATLAS_LEADER_SUNJIN_VINGSEONG" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_SUNJIN_VINGSEONG_32.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_SUNJIN_VINGSEONG" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_SUNJIN_VINGSEONG_45.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_SUNJIN_VINGSEONG" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_SUNJIN_VINGSEONG_50.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_SUNJIN_VINGSEONG" IconSize="55" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_SUNJIN_VINGSEONG_55.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_SUNJIN_VINGSEONG" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_SUNJIN_VINGSEONG_64.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_SUNJIN_VINGSEONG" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_SUNJIN_VINGSEONG_80.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_SUNJIN_VINGSEONG" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_SUNJIN_VINGSEONG_256.dds"/>
+	</IconTextureAtlases>
+
+	<IconDefinitions>
+		<Row Name="ICON_LEADER_SUNJIN_VINGSEONG"				Atlas="ICON_ATLAS_LEADER_SUNJIN_VINGSEONG" Index="0"/>
+	</IconDefinitions>
+</GameInfo>
